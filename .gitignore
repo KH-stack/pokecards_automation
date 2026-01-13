@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pdb
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Playwright
+playwright-report/
+test-results/
+*.webm
+*.zip
+
+# Node / Next
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+
+# Docker
+**/.docker/
+docker-data/
+*.log
+
+# Project outputs (do not commit)
+out/
+inbox/
+out/**
+
+# Generated jobs/debug artifacts
+**/jobs/
+**/debug/
+**/__tmp_*.png
+
+# Large assets (choose ONE strategy)
+# If you want to keep backgrounds out of git, ignore the library:
+#assets/bg_library/
+
+# If you want to keep back.jpg out of git too, uncomment:
+# assets/back.jpg
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk

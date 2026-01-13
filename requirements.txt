@@ -1,0 +1,7 @@
+streamlit
+playwright
+pillow
+reportlab
+rembg
+onnxruntime
+toml

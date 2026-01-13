@@ -1,0 +1,16 @@
+services:
+  pokecardmaker:
+    image: node:20-bullseye
+    container_name: pokecardmaker
+    working_dir: /app/pokecardmaker.net
+    volumes:
+      - ./app:/app
+      - pokecard_node_modules:/app/pokecardmaker.net/node_modules
+      - ./out:/out
+      - ./inbox:/inbox
+    ports:
+      - "3000:3000"
+    command: bash -lc "if [ ! -d node_modules ] || [ -z \"$(ls -A node_modules 2>/dev/null)\" ]; then npm install; fi; npm run create:data; npm run start -- -H 0.0.0.0 -p 3000"
+
+volumes:
+  pokecard_node_modules:
